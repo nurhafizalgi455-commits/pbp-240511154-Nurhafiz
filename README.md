@@ -14,7 +14,7 @@
 | Pertemuan 4 | LKP 3A | JavaScript Fundamentals & DOM | `pertemuan-4-lkp-3a` | selesai |
 | Pertemuan 5 | LKP 3B | React Fundamentals | `pertemuan-5-lkp-3b` | ✅ Selesai |
 | Pertemuan 6 | LKP 4A | Back-End dengan Express.js | `pertemuan-6-lkp-4a` | ✅ Selesai |
-| Pertemuan 7 | LKP 4B | Integrasi Database (MongoDB) | `pertemuan-7-lkp-4b` | ⏳ Belum |
+| Pertemuan 7 | LKP 4B | Integrasi Database (MongoDB) | `pertemuan-7-lkp-4b` | ✅ Selesai |
 | Pertemuan 8 | UTS | Proyek Web Full-Stack | - | ⏳ Belum |
 
 ## Tautan Live Demo
