@@ -17,7 +17,7 @@
 | Pertemuan 7 | LKP 4B | Integrasi Database (MongoDB) | `pertemuan-7-lkp-4b` | ✅ Selesai |
 | Pertemuan 8 | UTS | Proyek Web Full-Stack (Katalog Buku) | `pertemuan-8-uts` | ✅ Selesai |
 | Pertemuan 9 | LKP 5A | Pengenalan GUI Desktop (JavaFX & C# WPF) | `pertemuan-9-lkp-5a` | ✅ Selesai |
-| Pertemuan 10 | LKP 5B | Aplikasi Kalkulator | `-` | ⏳ Sedang dibuat |
+| Pertemuan 10 | LKP 5B | Aplikasi Kalkulator (C# WPF) | `pertemuan-10-lkp-5b` | ✅ Selesai |
 
 ## Tautan Live Demo
 * **Web Profil Interaktif (Pertemuan 2 & 3):** https://nurhafizalgi455-commits.github.io/tugas-pbp-pertemuan3/
